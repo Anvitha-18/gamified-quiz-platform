@@ -8,7 +8,7 @@ import {
   signOut
 } from "firebase/auth";
 
-const auth = getAuth(app);
+export const auth = getAuth(app);
 
 // Register
 export const registerUser = async (email, password) => {
