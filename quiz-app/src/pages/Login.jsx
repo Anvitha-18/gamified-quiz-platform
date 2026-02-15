@@ -1,13 +1,14 @@
-import { useState } from "react";
+import { useState,useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
+
 
 const Login = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
 
-  const { login } = useAuth();
+  const { login ,userRole,currentUser} = useAuth();
   const navigate = useNavigate();
 
   const handleSubmit = async (e) => {
@@ -25,7 +26,13 @@ const Login = () => {
       setError("Invalid credentials");
     }
   };
-
+   useEffect(() => {
+    if (userRole === "student") {
+      navigate("/student");
+    } else if (userRole === "teacher") {
+      navigate("/teacher");
+    }
+  }, [currentUser,userRole, navigate]);
   return (
     <div>
       <h2>Login</h2>

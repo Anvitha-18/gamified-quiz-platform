@@ -47,6 +47,9 @@ export default function AuthProvider({ children }) {
           setUserRole(docSnap.data().role);
         }
       }
+      else {
+      setUserRole(null);
+    }
 
       setLoading(false);
     });
@@ -59,12 +62,13 @@ export default function AuthProvider({ children }) {
     userRole,
     signup,
     login,
-    logout
+    logout,
+    loading
   };
 
   return (
     <AuthContext.Provider value={value}>
-      {!loading && children}
+      {children}
     </AuthContext.Provider>
   );
 }

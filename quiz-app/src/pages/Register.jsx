@@ -16,13 +16,15 @@ const Register = () => {
 
     if (!email || !password) {
       return setError("All fields are required");
+
     }
 
     try {
       await signup(email, password, role);
+      alert("Registration successful! Please login.");
       navigate("/");
     } catch (err) {
-        console.error(err);
+        console.error("Register Error:", err.code, err.message);
         setError("Failed to create account");
     }
   };
