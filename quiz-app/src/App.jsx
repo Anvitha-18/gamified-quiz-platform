@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+import QuizPage from "./pages/QuizPage";
+=======
 // import { useState } from 'react'
 import Login from './pages/Login'
 import Register from './pages/Register'
@@ -6,9 +9,13 @@ import TeacherDashboard from "./pages/TeacherDashboard";
 import ProtectedRoute from "./components/ProtectedRoute";
 import {Routes,Route} from 'react-router-dom'
 import './App.css'
+>>>>>>> dev
 
 
 function App() {
+<<<<<<< HEAD
+  return <QuizPage />;
+=======
   
 
   return (
@@ -23,6 +30,7 @@ function App() {
     
     </>
   )
+>>>>>>> dev
 }
 
-export default App
+export default App;
