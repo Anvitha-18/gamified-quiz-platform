@@ -1,7 +1,8 @@
 // import { useState } from 'react'
 import Login from './pages/Login'
 import Register from './pages/Register'
-// import {Routes,Route} from 'react-router'
+import {Routes,Route} from 'react-router-dom'
+// import { BrowserRouter } from 'react-router-dom';
 import './App.css'
 
 
@@ -10,11 +11,14 @@ function App() {
 
   return (
     <>
-    {/* <Routes>
-    <Route path="/member" element={<Login/>}/>
-    </Routes> */}
-    {/* <Login/> */}
-    <Register/>
+    {/* <BrowserRouter> */}
+    <Routes>
+      <Route path="/" element={<Login />} />
+      <Route path="/register" element={<Register />} />
+    </Routes>
+    {/* </BrowserRouter> */}
+    {/* <Login/>
+    <Register/> */}
     </>
   )
 }
