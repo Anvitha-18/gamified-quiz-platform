@@ -23,7 +23,8 @@ function App() {
       <Route path="/register" element={<Register />} />
       <Route path="/student" element={<ProtectedRoute role="student"><StudentDashboard /></ProtectedRoute>} />
       <Route path="/teacher" element={<ProtectedRoute role="teacher"><TeacherDashboard /></ProtectedRoute>} />
-      <Route path="/quiz" element={<QuizPage />} />
+      {/* <Route path="/quiz" element={<QuizPage />} /> */}
+      <Route path="/quiz/:id" element={<QuizPage />} />
     </Routes>
     
     </>

@@ -11,7 +11,7 @@ import {
   getDocs
 } from "firebase/firestore";
 
-const db = getFirestore(app);
+export const db = getFirestore(app);
 
 // Save user data (role, name, etc.)
 export const saveUserData = async (uid, data) => {
@@ -38,4 +38,3 @@ export const getQuizzes = async () => {
   }));
 };
 
-export default db;
