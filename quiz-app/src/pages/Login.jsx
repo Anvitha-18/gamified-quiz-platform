@@ -20,21 +20,23 @@ const Login = () => {
 
     try {
       await login(email, password);
-      navigate("/");
+      // navigate("/");
     } catch (err) {
         console.error(err);
       setError("Invalid credentials");
     }
   };
    useEffect(() => {
+    if (currentUser && userRole) {
     if (userRole === "student") {
       navigate("/student");
     } else if (userRole === "teacher") {
       navigate("/teacher");
     }
+  }
   }, [currentUser,userRole, navigate]);
   return (
-    <div>
+    <div className="login-container">
       <h2>Login</h2>
       {error && <p style={{ color: "red" }}>{error}</p>}
 

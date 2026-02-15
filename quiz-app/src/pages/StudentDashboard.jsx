@@ -15,7 +15,7 @@ export default function StudentDashboard() {
 
   // const [quizzes] = useState(sampleQuizzes);
   const [quizzes, setQuizzes] = useState([]);
-  const [takenQuizzes, setTakenQuizzes] = useState([]);
+  // const [takenQuizzes, setTakenQuizzes] = useState([]);
 
   const handleLogout = async () => {
     try {
@@ -37,6 +37,7 @@ export default function StudentDashboard() {
 
   fetchQuizzes();
 }, []);
+
 
   return (
     <div style={{ padding: "30px" }}>
@@ -75,7 +76,7 @@ export default function StudentDashboard() {
       <hr />
 
       {/* QUIZZES TAKEN */}
-      <h3>✅ Quizzes Taken</h3>
+      {/* <h3>✅ Quizzes Taken</h3>
 
       {takenQuizzes.length === 0 ? (
         <p>No quizzes taken yet.</p>
@@ -83,7 +84,7 @@ export default function StudentDashboard() {
         takenQuizzes.map((quiz, index) => (
           <p key={index}>{quiz}</p>
         ))
-      )}
+      )} */}
 
        <button
         onClick={handleLogout}
